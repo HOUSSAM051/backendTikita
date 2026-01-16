@@ -1,0 +1,776 @@
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Server running on port 5000
+MongoDB Connected: localhost
+GET /api/events
+GET /api/events
+GET /api/events
+GET /favicon.ico
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/69628f95e24e3b4497d2dd9a
+DELETE /api/tickets/:id called
+TicketId reçu: 69628f95e24e3b4497d2dd9a
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+GET /api/users
+GET /api/events
+PUT /api/events/696019210bc0f5970bdaf3bc
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc' }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6962c97c817be221238004f8
+DELETE /api/tickets/:id called
+TicketId reçu: 6962c97c817be221238004f8
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc' }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6962675931b784465b905503
+DELETE /api/tickets/:id called
+TicketId reçu: 6962675931b784465b905503
+Utilisateur authentifié: {
+  _id: new ObjectId('6961538b31b784465b90547f'),
+  name: 'Houssam',
+  email: 'houssam@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T19:14:19.625Z,
+  __v: 0
+}
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6962cb81817be22123800514
+DELETE /api/tickets/:id called
+TicketId reçu: 6962cb81817be22123800514
+Utilisateur authentifié: {
+  _id: new ObjectId('6961538b31b784465b90547f'),
+  name: 'Houssam',
+  email: 'houssam@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T19:14:19.625Z,
+  __v: 0
+}
+GET /api/events
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/users
+GET /api/events
+GET /api/events
+GET /favicon.ico
+POST /api/users/login
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/events
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '69626c24b3f3503ae6f1e8f2' }
+Event ID received: 69626c24b3f3503ae6f1e8f2
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963d4d2817be22123800540
+DELETE /api/tickets/:id called
+TicketId reçu: 6963d4d2817be22123800540
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/users
+PUT /api/users/6961049431b784465b9053f6
+PUT /api/users/6961049431b784465b9053f6
+GET /api/events
+PUT /api/events/69627dc2f8a6ffd01e6fd01e
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 2 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963d5b0817be2212380056f
+DELETE /api/tickets/:id called
+TicketId reçu: 6963d5b0817be2212380056f
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 2 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963d5cc817be2212380057d
+DELETE /api/tickets/:id called
+TicketId reçu: 6963d5cc817be2212380057d
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 2 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963d785817be2212380058f
+DELETE /api/tickets/:id called
+TicketId reçu: 6963d785817be2212380058f
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/events
+POST /api/users/login
+GET /api/events
+PUT /api/events/696019210bc0f5970bdaf3bc
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 2 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+PUT /api/events/696019210bc0f5970bdaf3bc
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963dac3817be221238005a0
+DELETE /api/tickets/:id called
+TicketId reçu: 6963dac3817be221238005a0
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963daee817be221238005bb
+DELETE /api/tickets/:id called
+TicketId reçu: 6963daee817be221238005bb
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 4 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963dd01817be221238005ee
+DELETE /api/tickets/:id called
+TicketId reçu: 6963dd01817be221238005ee
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 4 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/events
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+PUT /api/events/696019210bc0f5970bdaf3bc
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963dd51817be22123800608
+DELETE /api/tickets/:id called
+TicketId reçu: 6963dd51817be22123800608
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 5 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 4 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963deeb817be22123800627
+DELETE /api/tickets/:id called
+TicketId reçu: 6963deeb817be22123800627
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963df03817be2212380062f
+DELETE /api/tickets/:id called
+TicketId reçu: 6963df03817be2212380062f
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 4 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963e635817be22123800655
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e635817be22123800655
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963e635817be2212380065a
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e635817be2212380065a
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963e635817be2212380065f
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e635817be2212380065f
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963e635817be22123800664
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e635817be22123800664
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963e63d817be2212380066c
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e63d817be2212380066c
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 5 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963e70b817be221238006a8
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e70b817be221238006a8
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e70e817be221238006ad
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e70e817be221238006ad
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e70f817be221238006b2
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e70f817be221238006b2
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e710817be221238006b7
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e710817be221238006b7
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e710817be221238006bc
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e710817be221238006bc
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 5 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963e7a0817be221238006ed
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e7a0817be221238006ed
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e7a0817be221238006f2
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e7a0817be221238006f2
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e7a0817be221238006f7
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e7a0817be221238006f7
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e7a0817be221238006fc
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e7a0817be221238006fc
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e7a0817be22123800701
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e7a0817be22123800701
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 5 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963e7b1817be22123800724
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e7b1817be22123800724
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e7b1817be22123800729
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e7b1817be22123800729
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e7b1817be2212380072e
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e7b1817be2212380072e
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e7b1817be22123800733
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e7b1817be22123800733
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e7b1817be22123800738
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e7b1817be22123800738
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 3 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+POST /api/tickets
+Booking attempt: { eventId: '696019210bc0f5970bdaf3bc', quantity: 1 }
+Event ID received: 696019210bc0f5970bdaf3bc
+GET /api/tickets/my-tickets
+DELETE /api/tickets/6963e868817be22123800767
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e868817be22123800767
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e868817be2212380076c
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e868817be2212380076c
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+DELETE /api/tickets/6963e868817be22123800771
+DELETE /api/tickets/:id called
+TicketId reçu: 6963e868817be22123800771
+Utilisateur authentifié: {
+  _id: new ObjectId('6961049431b784465b9053f6'),
+  name: 'reddad11',
+  email: 'reddad@gmail.com',
+  role: 'user',
+  createdAt: 2026-01-09T13:37:24.075Z,
+  __v: 0
+}
+GET /api/events
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/tickets/my-tickets
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+POST /api/users/login
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/events
+GET /api/events
+GET /api/events
+GET /api/events
+GET /api/events
+POST /api/users/login
+GET /api/events
+POST /api/events
+GET /api/events
+POST /api/users/login
+GET /api/events
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/tickets/my-tickets
+GET /api/events
+GET /api/tickets/my-tickets
+GET /api/events
+POST /api/users/login
+POST /api/users/login
